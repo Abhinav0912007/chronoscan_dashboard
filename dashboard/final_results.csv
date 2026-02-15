@@ -1,0 +1,8 @@
+Modality,Anatomy/Class,Dice_Score,Dataset_Size_GB
+MRI,Brain_Tuberculosis,0.85,10.0
+CT_Scan,Brain_Tuberculosis,0.667,12.0
+CT_Scan,Spleen,0.667,12.0
+X-Ray,COVID19,0.67,1.67
+X-Ray,NORMAL,0.67,1.67
+X-Ray,PNEUMONIA,0.67,1.67
+X-Ray,TUBERCULOSIS,0.67,1.67
